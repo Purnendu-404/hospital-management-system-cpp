@@ -236,19 +236,6 @@ When the application starts, all data is automatically restored.
 
 ---
 
-# 📖 Future Improvements
-
-- Login System
-- Password Authentication
-- Better Date & Time Validation
-- Search by ID
-- Appointment Rescheduling
-- Billing Module
-- Medicine Inventory
-- GUI Version (Qt)
-- Database Integration (MySQL/SQLite)
-
----
 
 # 👨‍💻 Author
 
